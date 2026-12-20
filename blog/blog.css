@@ -66,6 +66,10 @@ article ul { padding-left: 1.4rem; }
 .entries .byline { margin-block: 0 .4rem; }
 .contact { border-top: 1px solid var(--line); padding-top: 1.35rem; }
 .site-footer { border-top: 1px solid var(--line); }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-block: 1.35rem 0; }
+.actions a { display: inline-flex; align-items: center; padding: .6rem .9rem; border: 1px solid var(--accent); border-radius: 6px; font-size: .95rem; font-weight: 650; text-decoration: none; }
+.actions a:first-child { color: white; background: var(--accent); }
+.actions a:first-child:hover { background: #093b34; }
 
 @media (max-width: 575px) {
   h1 { font-size: 2rem; }

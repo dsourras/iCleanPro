@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://icleanpro.gr/</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://icleanpro.gr/privacy.html</loc>
@@ -12,6 +13,14 @@
   </url>
   <url>
     <loc>https://icleanpro.gr/blog/katharismos-vitrinas-larisa/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://icleanpro.gr/ypiresies/genikoi-katharismoi-larisa/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://icleanpro.gr/ypiresies/katharismos-vitrinon-larisa/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
 </urlset>
