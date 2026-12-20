@@ -930,8 +930,10 @@
 
     @media (max-width: 480px) {
       .wrap, .nav-inner { width: calc(100% - 16px); }
-      .brand img { height: 42px; }
-      .nav-inner { min-height: 70px; }
+      .brand { min-width: 0; flex: 0 1 auto; gap: 8px; }
+      .brand img { height: 42px; flex: none; }
+      .brand-subtitle { overflow-wrap: anywhere; }
+      .nav-inner { min-height: 70px; gap: 8px; }
       h1 { font-size: 2.15rem; }
       .section-title { font-size: clamp(1.8rem, 9vw, 2.2rem); }
       .feature-card, .info-card, .app-card, .contact-card, details.faq-card, .final-cta { padding: 18px; border-radius: 20px; }
@@ -956,8 +958,8 @@
 
   <nav class="nav">
     <div class="nav-inner">
-      <a href="#" class="brand" aria-label="iCleanPro homepage">
-        <img src="logo111.png" alt="iCleanPro logo" />
+      <a href="/" class="brand" aria-label="iCleanPro, αρχική σελίδα">
+        <img src="/logo-180.webp" width="180" height="120" alt="" />
         <div class="brand-meta">
           <div class="brand-title">iCleanPro</div>
           <div class="brand-subtitle">Professional Cleaning Services</div>
@@ -1156,7 +1158,7 @@
     <section class="section reveal" id="pricing">
       <h2 class="section-title">Χρεώσεις και βασικοί κανόνες.</h2>
       <p class="section-text">
-        Η χρέωση εξαρτάται από το είδος της υπηρεσίας. Για τζάμια και βιτρίνες ισχύει fixed τιμή ανά βιτρίνα. Για καθαρισμούς χώρων ισχύει χρονομέτρηση, εκτός αν έχει προηγηθεί διαφορετική συμφωνία.
+        Η χρέωση εξαρτάται από το είδος της υπηρεσίας. Για τζάμια και βιτρίνες συμφωνούμε σταθερή τιμή ανά βιτρίνα. Για καθαρισμούς χώρων ισχύει χρονομέτρηση, εκτός αν έχει προηγηθεί διαφορετική συμφωνία.
       </p>
 
       <div class="split">
@@ -1307,6 +1309,9 @@
         Ετοιμάζετε ραντεβού για το κατάστημα; Δείτε
         <a class="contact-link" href="/blog/katharismos-vitrinas-larisa/">τι να ελέγξετε πριν κλείσετε καθαρισμό βιτρίνας</a>.
       </p>
+      <p class="section-text">
+        Για σπίτι ή γραφείο, δείτε <a class="contact-link" href="/blog/kostos-genikou-katharismou-larisa/">πώς υπολογίζεται το κόστος γενικού καθαρισμού</a>.
+      </p>
       <a class="btn btn-secondary" href="/blog/">Όλοι οι οδηγοί</a>
     </section>
 
@@ -1394,8 +1399,8 @@
       <div class="footer-line"></div>
 
       <div class="footer-top">
-        <a href="#" class="footer-brand" aria-label="iCleanPro homepage">
-          <img src="logo111.png" alt="iCleanPro logo" />
+        <a href="/" class="footer-brand" aria-label="iCleanPro, αρχική σελίδα">
+          <img src="/logo-180.webp" width="180" height="120" alt="" />
           <div class="footer-copy">
             <div class="footer-title">iCleanPro</div>
             <div class="footer-subtitle">Professional Cleaning Services</div>
